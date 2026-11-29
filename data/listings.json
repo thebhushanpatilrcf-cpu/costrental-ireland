@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T00:56:36Z",
+  "last_updated": "2026-11-29T08:13:55Z",
   "listings": [
     {
       "id": "ah-parkstreet",
@@ -2775,6 +2775,40 @@
       "ber_rating": "A2",
       "provider_url": "https://affordablehomes.ie",
       "date_opens": "30 November 2026 at 09:00"
+    },
+    {
+      "id": "lda-shanganagh-castle-estate-shankill-dublin-18-7",
+      "provider": "LDA",
+      "name": "Shanganagh Castle Estate",
+      "location": "Shankill, Co.Dublin",
+      "county": "Dublin",
+      "bedrooms": "",
+      "rent": null,
+      "status": "open",
+      "status_text": "Applications Now Open",
+      "description": "The Land Development Agency presents Shanganagh Castle Estate, located in Shankill, Dublin 18. Shankill offers the peaceful charm of village life, while vibrant Dublin city is just a short commute away. The N11 and M50 roads are nearby, while the loc",
+      "amenities": [],
+      "parking": false,
+      "url": "https://lda.ie/homes/lda-cost-rental/shanganagh-castle-estate-shankill-dublin-18-7",
+      "image": "https://lda.ie/uploads/images/_listingsTransformSmall/Shanganagh-D18-Info-Card.png",
+      "provider_url": "https://lda.ie"
+    },
+    {
+      "id": "cluid-oscar-traynor-woods-phase-two",
+      "provider": "Clúid Housing",
+      "name": "Oscar Traynor Woods – Phase Two",
+      "location": "Coolock Lane, Coolock, Dublin 17",
+      "county": "Dublin",
+      "bedrooms": "",
+      "rent": null,
+      "status": "open",
+      "status_text": "Applications Open",
+      "description": "",
+      "amenities": [],
+      "parking": null,
+      "url": "https://www.cluid.ie/property/oscar-traynor-woods-phase-two/",
+      "image": "https://www.cluid.ie/wp-content/uploads/2026/11/otw-p2-540x340.jpg",
+      "provider_url": "https://www.cluid.ie"
     }
   ],
   "providers": [
