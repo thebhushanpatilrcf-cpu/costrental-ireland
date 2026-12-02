@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T05:57:43Z",
+  "last_updated": "2026-12-02T15:18:50Z",
   "listings": [
     {
       "id": "buy-hamp",
@@ -11,7 +11,7 @@
       "price": 370000,
       "status": "open",
       "status_text": "Applications Open",
-      "description": "Hampton Demesne, Balbriggan, Co. Dublin - Additional Units applications will be open from 12:00 on the 2nd of December 2026.",
+      "description": "Welcome to Hampton Demesne. Fingal County Council is delighted to partner with the Land Development Agency (LDA) and Ballymore to bring Starter Homes to Castlelands in Balbriggan. A coastal town with a strong sense of identity and a growing sense of opportunity. Rooted in its maritime history, it is now one of Dublin’s youngest and fastest-growing communities, where a new generation is choosing to make a start. Hampton Demesne is a carefully considered new neighbourhood offering a high standard of contemporary living.",
       "availability": "",
       "url": "https://affordablehomes.ie/buy/hamp/",
       "image": "https://newstarterhomes.ie/uploads/images/BM%20Balbriggan%20High%20Res-53%20(2",
@@ -29,9 +29,9 @@
       "county": "Mayo",
       "bedrooms": "2 & 3 Bed",
       "price": 260000,
-      "status": "coming_soon",
-      "status_text": "Coming Soon",
-      "description": "Heather View applications will be open from 09:30 on the 2nd of December 2026.",
+      "status": "open",
+      "status_text": "Applications Open",
+      "description": "Snugborough, Castlebar, offering convenient access to local amenities, schools, retail, and major roadways like the N5 and N84. The location offers a short drive to the natural landscapes of County Mayo, including scenic lakes, woodland walks, and mountain trails.",
       "availability": "",
       "url": "https://affordablehomes.ie/buy/heatherview/",
       "image": "https://newstarterhomes.ie/uploads/images/properties/header.jpg",
@@ -151,8 +151,8 @@
       "county": "Galway",
       "bedrooms": "1 Bed",
       "price": 234980,
-      "status": "closed",
-      "status_text": "Applications Closed",
+      "status": "open",
+      "status_text": "Applications Open",
       "description": "Red Fox Residential proudly presents 2 new homes for sale at Radharc Na Tornóige, Headford Road, Galway City. Two no. 1 bed apartments on the ground floor (no parking space)  are being made available for sale in partnership with Galway City Council through the affordable purchase arrangements, under the Affordable Housing Act 2021 and associated regulations.",
       "availability": "",
       "url": "https://affordablehomes.ie/buy/radharcnatornoige/",
@@ -163,7 +163,27 @@
       "date_closes": null,
       "date_opens": null,
       "price_from": 234980,
-      "price_to": 325000
+      "price_to": null
+    },
+    {
+      "id": "buy-radharcnaornoige2",
+      "provider": "Galway City Council",
+      "name": "Radharc Na Tornoige",
+      "location": "Headford Road, Co. Galway",
+      "county": "Galway",
+      "bedrooms": "2 Bed",
+      "price": 325000,
+      "status": "closed",
+      "status_text": "Applications Closed",
+      "description": "Red Fox Residential proudly presents 1 new home for sale at Radharc Na Tornóige, Headford Road, Galway City.  One no. 2 bed Duplex apartment (1 parking space)  is being made available for sale in partnership with Galway City Council through the affordable purchase arrangements, under the Affordable Housing Act 2021 and associated regulations.",
+      "availability": "",
+      "url": "https://affordablehomes.ie/buy/radharcnaornoige2/",
+      "image": "https://newstarterhomes.ie/uploads/images/Block%20B%20PC.png",
+      "provider_url": "https://affordablehomes.ie",
+      "ber_rating": "",
+      "property_type": "duplex",
+      "date_closes": null,
+      "date_opens": null
     },
     {
       "id": "buy-marketclose1",
