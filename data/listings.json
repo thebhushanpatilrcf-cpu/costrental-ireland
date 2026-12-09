@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T07:21:04Z",
+  "last_updated": "2026-12-09T22:56:20Z",
   "listings": [
     {
       "id": "ah-oscar",
@@ -2814,6 +2814,23 @@
       "ber_rating": "A",
       "provider_url": "https://affordablehomes.ie",
       "date_closes": "09 December 2026 at 17:00"
+    },
+    {
+      "id": "lda-barnwell-point-hansfield-dublin-15-10",
+      "provider": "LDA",
+      "name": "Barnwell Point",
+      "location": "Hansfield, Dublin 15",
+      "county": "Dublin",
+      "bedrooms": "2 Bed",
+      "rent": 1400,
+      "status": "open",
+      "status_text": "Applications Now Open",
+      "description": "The Land Development Agency (LDA) presents Barnwell Point Apartments. Located beside Hansfield Train Station and a short stroll away from Ongar Village. Barnwell Point is close to the M3 Motorway and has access to the M50 Motorway via the Blanchardst",
+      "amenities": [],
+      "parking": null,
+      "url": "https://lda.ie/homes/lda-cost-rental/barnwell-point-hansfield-dublin-15-10",
+      "image": "https://lda.ie/uploads/images/_listingsTransformSmall/Barnwell-1.jpg",
+      "provider_url": "https://lda.ie"
     }
   ],
   "providers": [
