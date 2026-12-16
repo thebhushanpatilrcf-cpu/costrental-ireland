@@ -1,6 +1,28 @@
 {
-  "last_updated": "2026-12-16T03:51:22Z",
+  "last_updated": "2026-12-16T08:37:56Z",
   "listings": [
+    {
+      "id": "ah-semp",
+      "provider": "Tuath Housing",
+      "name": "Semple Woods, Donabate, Co. Dublin",
+      "location": "Donabate, Co. Dublin",
+      "county": "Dublin",
+      "bedrooms": "2 Bed",
+      "rent": 1612,
+      "status": "coming_soon",
+      "status_text": "Coming Soon",
+      "description": "Semple Woods, Donabate, Co. Dublin applications will be open from 14:00 on the 16th of December 2026.",
+      "amenities": [],
+      "parking": null,
+      "url": "https://affordablehomes.ie/rent/semp/",
+      "image": "https://newstarterhomes.ie/uploads/images/Semple-Woods-Web-Page(1",
+      "provider_url": "https://affordablehomes.ie",
+      "ber_rating": "A2",
+      "property_type": "apartment",
+      "date_closes": null,
+      "date_opens": null,
+      "market_rent": 2300
+    },
     {
       "id": "ah-ballynak",
       "provider": "Tuath Housing",
