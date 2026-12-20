@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T23:39:18Z",
+  "last_updated": "2026-12-20T14:35:39Z",
   "listings": [
     {
       "id": "ah-greville",
@@ -2660,44 +2660,6 @@
       "date_closes": null,
       "date_opens": null,
       "market_rent": 2000
-    },
-    {
-      "id": "affordable-semp",
-      "provider": "AffordableHomes.ie",
-      "name": "Read More",
-      "location": "Donabate, Co. Dublin",
-      "county": "Dublin",
-      "bedrooms": "2 Bed",
-      "rent": 1612,
-      "status": "open",
-      "status_text": "Applications Open",
-      "description": "",
-      "amenities": [],
-      "parking": null,
-      "url": "https://affordablehomes.ie/rent/semp/",
-      "image": "https://affordablehomes.ie/uploads/images/Semple-Woods-Web-Page(1).png",
-      "ber_rating": "A2",
-      "provider_url": "https://affordablehomes.ie",
-      "date_closes": "23 December 2026 at 14:00"
-    },
-    {
-      "id": "affordable-greville",
-      "provider": "AffordableHomes.ie",
-      "name": "Read More",
-      "location": "Mullingar, Co. Westmeath",
-      "county": "",
-      "bedrooms": "2 Bed",
-      "rent": 1095,
-      "status": "open",
-      "status_text": "Applications Open",
-      "description": "",
-      "amenities": [],
-      "parking": null,
-      "url": "https://affordablehomes.ie/rent/greville/",
-      "image": "https://affordablehomes.ie/uploads/images/Media%20Greville%20Park.jpg",
-      "ber_rating": "A2",
-      "provider_url": "https://affordablehomes.ie",
-      "date_closes": "22 December 2026 at 14:00"
     }
   ],
   "providers": [
