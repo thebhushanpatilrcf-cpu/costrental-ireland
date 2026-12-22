@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T01:05:56Z",
+  "last_updated": "2026-12-22T15:57:55Z",
   "listings": [
     {
       "id": "ah-greville",
@@ -9,8 +9,8 @@
       "county": "Westmeath",
       "bedrooms": "2 Bed",
       "rent": 1095,
-      "status": "open",
-      "status_text": "Applications Open",
+      "status": "closed",
+      "status_text": "Applications Closed",
       "description": "Greville Park is a vibrant new community only a stone’s throw from the vibrant town of Mullingar, Co. Westmeath, close to excellent local amenities and transport links to Dublin.",
       "amenities": [],
       "parking": null,
@@ -21,7 +21,9 @@
       "property_type": "apartment",
       "date_closes": null,
       "date_opens": null,
-      "market_rent": 1300
+      "market_rent": 1300,
+      "price_from": 1095,
+      "price_to": null
     },
     {
       "id": "ah-semp",
@@ -2112,28 +2114,6 @@
       "market_rent": 2000
     },
     {
-      "id": "ah-grevillepark",
-      "provider": "Tuath Housing",
-      "name": "Greville Park, Mullingar",
-      "location": "Mullingar, Co. Westmeath",
-      "county": "Westmeath",
-      "bedrooms": "2 Bed",
-      "rent": 1095,
-      "status": "closed",
-      "status_text": "Applications Closed",
-      "description": "Tuath Housing is pleased to introduce modern, A-rated Cost Rental homes at Greville Park, a vibrant new community only a stone’s throw from the vibrant town of Mullingar, Co. Westmeath, close to excellent local amenities and transport links to Dublin.",
-      "amenities": [],
-      "parking": null,
-      "url": "https://affordablehomes.ie/rent/grevillepark/",
-      "image": "https://newstarterhomes.ie/uploads/images/properties/buy/greville-park/Greville-Park-header1400x600.jpg",
-      "provider_url": "https://affordablehomes.ie",
-      "ber_rating": "A2",
-      "property_type": "apartment",
-      "date_closes": null,
-      "date_opens": null,
-      "market_rent": 1300
-    },
-    {
       "id": "ah-maple-woods-0825",
       "provider": "Tuath Housing",
       "name": "Maple Woods, Ballinacurra, Midleton",
@@ -2660,44 +2640,6 @@
       "date_closes": null,
       "date_opens": null,
       "market_rent": 2000
-    },
-    {
-      "id": "affordable-semp",
-      "provider": "AffordableHomes.ie",
-      "name": "Read More",
-      "location": "Donabate, Co. Dublin",
-      "county": "Dublin",
-      "bedrooms": "2 Bed",
-      "rent": 1612,
-      "status": "open",
-      "status_text": "Applications Open",
-      "description": "",
-      "amenities": [],
-      "parking": null,
-      "url": "https://affordablehomes.ie/rent/semp/",
-      "image": "https://affordablehomes.ie/uploads/images/Semple-Woods-Web-Page(1).png",
-      "ber_rating": "A2",
-      "provider_url": "https://affordablehomes.ie",
-      "date_closes": "23 December 2026 at 14:00"
-    },
-    {
-      "id": "affordable-greville",
-      "provider": "AffordableHomes.ie",
-      "name": "Read More",
-      "location": "Mullingar, Co. Westmeath",
-      "county": "",
-      "bedrooms": "2 Bed",
-      "rent": 1095,
-      "status": "open",
-      "status_text": "Applications Open",
-      "description": "",
-      "amenities": [],
-      "parking": null,
-      "url": "https://affordablehomes.ie/rent/greville/",
-      "image": "https://affordablehomes.ie/uploads/images/Media%20Greville%20Park.jpg",
-      "ber_rating": "A2",
-      "provider_url": "https://affordablehomes.ie",
-      "date_closes": "22 December 2026 at 14:00"
     }
   ],
   "providers": [
