@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T15:57:55Z",
+  "last_updated": "2026-12-22T16:19:46Z",
   "listings": [
     {
       "id": "ah-greville",
@@ -2640,6 +2640,25 @@
       "date_closes": null,
       "date_opens": null,
       "market_rent": 2000
+    },
+    {
+      "id": "affordable-semp",
+      "provider": "AffordableHomes.ie",
+      "name": "Read More",
+      "location": "Donabate, Co. Dublin",
+      "county": "Dublin",
+      "bedrooms": "2 Bed",
+      "rent": 1612,
+      "status": "open",
+      "status_text": "Applications Open",
+      "description": "",
+      "amenities": [],
+      "parking": null,
+      "url": "https://affordablehomes.ie/rent/semp/",
+      "image": "https://affordablehomes.ie/uploads/images/Semple-Woods-Web-Page(1).png",
+      "ber_rating": "A2",
+      "provider_url": "https://affordablehomes.ie",
+      "date_closes": "23 December 2026 at 14:00"
     }
   ],
   "providers": [
